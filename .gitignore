@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+states.txt
+output.txt
+score.txt
